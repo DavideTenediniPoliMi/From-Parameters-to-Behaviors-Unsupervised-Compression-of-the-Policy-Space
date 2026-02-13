@@ -1,0 +1,20 @@
+Analyzing environment: MountainCarContinuous-v0
+
+==================================================
+        LaTeX Table Rows (data only)        
+==================================================
+
+\multirow{3}*{\rotatebox{90}{Small}} & 10k  &  N/A  &  N/A  &  N/A  \\
+& 50k  &  N/A  &  N/A  &  N/A  \\
+& 100k &  N/A  &  N/A  &  N/A  \\
+\midrule
+\multirow{3}*{\rotatebox{90}{Medium}} & 10k  &  N/A  &  N/A  &  N/A  \\
+& 50k  &  N/A  &  N/A  &  N/A  \\
+& 100k &  N/A  &  N/A  &  N/A  \\
+\midrule
+\multirow{3}*{\rotatebox{90}{Large}} & 10k  &  N/A  &  N/A  &  N/A  \\
+& 50k  &  N/A  &  N/A  &  N/A  \\
+& 100k &  N/A  &  N/A  &  N/A  \\
+
+==================================================
+

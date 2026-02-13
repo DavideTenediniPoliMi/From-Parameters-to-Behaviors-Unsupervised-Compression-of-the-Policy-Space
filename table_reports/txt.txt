@@ -1,0 +1,12 @@
+\multirow{3}*{\rotatebox{90}{Small}} & 10k  & $0.73_{\tiny{\pm .16}}$ & $0.66_{\tiny{\pm .18}}$ & $0.98_{\tiny{\pm .03}}$ \\
+& 50k  & $0.64_{\tiny{\pm .19}}$ & $0.98_{\tiny{\pm .03}}$ & $0.99_{\tiny{\pm .02}}$ \\
+& 100k & $0.73_{\tiny{\pm .05}}$ & $0.80_{\tiny{\pm .21}}$ & $0.94_{\tiny{\pm .06}}$ \\
+\midrule
+\multirow{3}*{\rotatebox{90}{Medium}} & 10k  & $0.95_{\tiny{\pm .05}}$ & $1.01_{\tiny{\pm .01}}$ & $1.01_{\tiny{\pm .01}}$ \\
+& 50k  & $0.78_{\tiny{\pm .13}}$ & $1.01_{\tiny{\pm .00}}$ & $1.01_{\tiny{\pm .00}}$ \\
+& 100k & $0.82_{\tiny{\pm .10}}$ & $1.01_{\tiny{\pm .00}}$ & $1.01_{\tiny{\pm .01}}$ \\
+\midrule
+\multirow{3}*{\rotatebox{90}{Large}} & 10k  & $1.01_{\tiny{\pm .00}}$ & $1.00_{\tiny{\pm .01}}$ & $1.01_{\tiny{\pm .00}}$ \\
+& 50k  & $1.01_{\tiny{\pm .00}}$ & $1.01_{\tiny{\pm .00}}$ & $1.00_{\tiny{\pm .00}}$ \\
+& 100k & $1.01_{\tiny{\pm .00}}$ & $1.01_{\tiny{\pm .00}}$ & $1.00_{\tiny{\pm .00}}$ \\
+\bottomrule

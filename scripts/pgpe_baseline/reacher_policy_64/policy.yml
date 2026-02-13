@@ -1,0 +1,6 @@
+layer_shapes: 
+  - [6, 64, true]
+  - [64, 64, true]
+  - [64, 2, true]
+activation_func: elu
+last_activation_func: tanh

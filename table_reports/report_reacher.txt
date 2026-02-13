@@ -1,0 +1,207 @@
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.0001, Dim=1
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 0/10 collapsed runs.
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'length' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   0.0000 | Range: [ 50.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   0.0000 | Range: [ 50.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+
+  ### Stat: 'quad_I' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   6.9042 | Range: [  0.0000,  49.9000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   6.9930 | Range: [  0.0000,  49.5000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.2%]
+
+  ### Stat: 'quad_II' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   5.2823 | Range: [  0.0000,  45.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   4.5857 | Range: [  0.0000,  29.5000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   65.6%]
+
+  ### Stat: 'quad_III' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   5.2755 | Range: [  0.0000,  44.7000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   7.1549 | Range: [  0.0000,  41.8000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   93.5%]
+
+  ### Stat: 'quad_IV' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   6.8966 | Range: [  0.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   6.5484 | Range: [  0.3000,  45.4000]
+    - Range Coverage %:             [Lower Bound:   99.4%] [Upper Bound:   90.8%]
+
+  ### Stat: 'radial_speed' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  55.2529 | Range: [  0.0464, 180.9010]
+    - Latent Grid:                  Runs: 10 | Std Dev:  55.6024 | Range: [  0.2166, 158.4920]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:   87.6%]
+
+  ### Stat: 'rot_ccw' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  11.0358 | Range: [  0.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:  10.8838 | Range: [  0.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+
+  ### Stat: 'rot_cw' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  11.0358 | Range: [  0.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:  10.8838 | Range: [  0.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  72.4666 | Range: [  8.6854, 396.2770]
+    - Latent Grid:                  Runs: 10 | Std Dev:  79.3742 | Range: [  4.4280, 380.2139]
+    - Range Coverage %:             [Lower Bound:  101.1%] [Upper Bound:   95.9%]
+
+  ### Stat: 'standard' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   1.1415 | Range: [-114.9968, -102.7537]
+    - Latent Grid:                  Runs: 10 | Std Dev:  32.8946 | Range: [-108.6622,  -8.9494]
+    - Range Coverage %:             [Lower Bound:   48.3%] [Upper Bound:  866.2%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.0001, Dim=2
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 0/10 collapsed runs.
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'length' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   0.0000 | Range: [ 50.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   0.0000 | Range: [ 50.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+
+  ### Stat: 'quad_I' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   6.9042 | Range: [  0.0000,  49.9000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   7.5134 | Range: [  0.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.2%]
+
+  ### Stat: 'quad_II' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   5.2823 | Range: [  0.0000,  45.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   6.8696 | Range: [  0.0000,  43.9000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   97.6%]
+
+  ### Stat: 'quad_III' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   5.2755 | Range: [  0.0000,  44.7000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   6.9458 | Range: [  0.0000,  44.6000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.8%]
+
+  ### Stat: 'quad_IV' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   6.8966 | Range: [  0.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   7.6748 | Range: [  0.0000,  49.9000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.8%]
+
+  ### Stat: 'radial_speed' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  55.2529 | Range: [  0.0464, 180.9010]
+    - Latent Grid:                  Runs: 10 | Std Dev:  59.8086 | Range: [  0.0102, 172.0357]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   95.1%]
+
+  ### Stat: 'rot_ccw' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  11.0358 | Range: [  0.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:  11.6611 | Range: [  0.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+
+  ### Stat: 'rot_cw' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  11.0358 | Range: [  0.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:  11.6611 | Range: [  0.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  72.4666 | Range: [  8.6854, 396.2770]
+    - Latent Grid:                  Runs: 10 | Std Dev:  79.3405 | Range: [  0.6306, 395.9544]
+    - Range Coverage %:             [Lower Bound:  102.1%] [Upper Bound:   99.9%]
+
+  ### Stat: 'standard' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   1.1415 | Range: [-114.9968, -102.7537]
+    - Latent Grid:                  Runs: 10 | Std Dev:  27.3587 | Range: [-112.5700,  -8.0477]
+    - Range Coverage %:             [Lower Bound:   80.2%] [Upper Bound:  873.5%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.0001, Dim=3
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 0/10 collapsed runs.
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'length' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   0.0000 | Range: [ 50.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   0.0000 | Range: [ 50.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+
+  ### Stat: 'quad_I' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   6.9042 | Range: [  0.0000,  49.9000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   6.8521 | Range: [  0.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.2%]
+
+  ### Stat: 'quad_II' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   5.2823 | Range: [  0.0000,  45.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   5.4448 | Range: [  0.0000,  44.7000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.3%]
+
+  ### Stat: 'quad_III' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   5.2755 | Range: [  0.0000,  44.7000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   6.1476 | Range: [  0.0000,  43.8000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   98.0%]
+
+  ### Stat: 'quad_IV' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   6.8966 | Range: [  0.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:   7.3942 | Range: [  0.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+
+  ### Stat: 'radial_speed' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  55.2529 | Range: [  0.0464, 180.9010]
+    - Latent Grid:                  Runs: 10 | Std Dev:  59.2443 | Range: [  0.0072, 183.0139]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.2%]
+
+  ### Stat: 'rot_ccw' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  11.0358 | Range: [  0.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:  11.6046 | Range: [  0.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+
+  ### Stat: 'rot_cw' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  11.0358 | Range: [  0.0000,  50.0000]
+    - Latent Grid:                  Runs: 10 | Std Dev:  11.6046 | Range: [  0.0000,  50.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:  72.4666 | Range: [  8.6854, 396.2770]
+    - Latent Grid:                  Runs: 10 | Std Dev:  78.8605 | Range: [  0.4726, 395.0886]
+    - Range Coverage %:             [Lower Bound:  102.1%] [Upper Bound:   99.7%]
+
+  ### Stat: 'standard' ###
+  - Policy: medium_large | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 10 | Std Dev:   1.1415 | Range: [-114.9968, -102.7537]
+    - Latent Grid:                  Runs: 10 | Std Dev:  22.7704 | Range: [-110.9855,  -7.3039]
+    - Range Coverage %:             [Lower Bound:   67.2%] [Upper Bound:  879.6%]

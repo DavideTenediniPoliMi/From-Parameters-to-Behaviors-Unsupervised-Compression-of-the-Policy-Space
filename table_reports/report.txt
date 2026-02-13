@@ -1,0 +1,1715 @@
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.01, Dim=1
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 13/27 collapsed runs.
+  Breakdown by Policy Size:
+    - small  : 5 run(s)
+    - medium : 0 run(s)
+    - large  : 8 run(s)
+  Breakdown by Dataset Size:
+    - 10000 : 4 run(s)
+    - 50000 : 4 run(s)
+    - 100000: 5 run(s)
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  65.3915 | Range: [  0.0000, 398.5367]
+    - Latent Grid:                  Runs: 2  | Std Dev:  47.8455 | Range: [  0.0000, 333.1118]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   83.6%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  68.5951 | Range: [  0.0000, 463.0439]
+    - Latent Grid:                  Runs: 2  | Std Dev:  19.1463 | Range: [  0.0000,  52.8150]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   11.4%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.8879 | Range: [  0.0000, 867.6180]
+    - Latent Grid:                  Runs: 3  | Std Dev:  71.4897 | Range: [  0.0000, 329.6555]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   38.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1767 | Range: [  0.0000, 878.6926]
+    - Latent Grid:                  Runs: 3  | Std Dev:  93.7416 | Range: [  0.0000, 418.2987]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   47.6%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.6368 | Range: [  0.0000, 856.9798]
+    - Latent Grid:                  Runs: 3  | Std Dev:  67.0818 | Range: [  0.0000, 383.4002]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   44.7%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  60.3591 | Range: [  0.0000, 794.5695]
+    - Latent Grid:                  Runs: 1  | Std Dev:  18.0253 | Range: [ 36.9563, 153.6271]
+    - Range Coverage %:             [Lower Bound:   95.3%] [Upper Bound:   19.3%]
+
+  ### Stat: 'left' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  63.7959 | Range: [-99.8942,  98.7990]
+    - Latent Grid:                  Runs: 2  | Std Dev:  53.3503 | Range: [-94.4184,  95.7144]
+    - Range Coverage %:             [Lower Bound:   97.2%] [Upper Bound:   98.4%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  63.9465 | Range: [-99.8990,  98.6736]
+    - Latent Grid:                  Runs: 2  | Std Dev:  33.1535 | Range: [-82.6474,  70.3204]
+    - Range Coverage %:             [Lower Bound:   91.3%] [Upper Bound:   85.7%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.8464 | Range: [-99.8990,  96.2749]
+    - Latent Grid:                  Runs: 3  | Std Dev:  53.9168 | Range: [-91.4167,  97.3481]
+    - Range Coverage %:             [Lower Bound:   95.7%] [Upper Bound:  100.5%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1028 | Range: [-99.8990,  95.9129]
+    - Latent Grid:                  Runs: 3  | Std Dev:  56.6712 | Range: [-98.7801,  97.6306]
+    - Range Coverage %:             [Lower Bound:   99.4%] [Upper Bound:  100.9%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.4893 | Range: [-99.8990,  96.2536]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.5439 | Range: [-98.0614,  97.9488]
+    - Range Coverage %:             [Lower Bound:   99.1%] [Upper Bound:  100.9%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  62.9031 | Range: [-99.8990,  95.6675]
+    - Latent Grid:                  Runs: 1  | Std Dev:  26.6032 | Range: [-99.8990,  17.9504]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   60.3%]
+
+  ### Stat: 'length' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 339.5523 | Range: [ 68.7241, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev: 336.7396 | Range: [104.5895, 999.0000]
+    - Range Coverage %:             [Lower Bound:   96.1%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 333.2045 | Range: [ 69.9437, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev: 289.8609 | Range: [236.8810, 999.0000]
+    - Range Coverage %:             [Lower Bound:   82.0%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.0468 | Range: [ 65.8808, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 377.7395 | Range: [ 79.1984, 999.0000]
+    - Range Coverage %:             [Lower Bound:   98.6%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 304.1934 | Range: [ 65.8742, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 278.3370 | Range: [171.2759, 999.0000]
+    - Range Coverage %:             [Lower Bound:   88.7%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.9050 | Range: [ 65.8675, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 305.0803 | Range: [128.4026, 999.0000]
+    - Range Coverage %:             [Lower Bound:   93.3%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 1  | Std Dev: 296.8561 | Range: [ 65.8742, 999.0000]
+    - Latent Grid:                  Runs: 1  | Std Dev:  49.8908 | Range: [497.5789, 999.0000]
+    - Range Coverage %:             [Lower Bound:   53.7%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.3117 | Range: [  0.0001,   1.9892]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.2125 | Range: [  0.0022,   1.3525]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:   68.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.3326 | Range: [  0.0000,   2.0558]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.0803 | Range: [  0.0023,   0.2637]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:   12.8%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3090 | Range: [  0.0000,   2.0720]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3056 | Range: [  0.0002,   1.7419]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   84.1%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3039 | Range: [  0.0000,   2.0827]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3800 | Range: [  0.0002,   1.4967]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   71.9%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3071 | Range: [  0.0000,   2.0879]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3093 | Range: [  0.0001,   1.5106]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   72.3%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:   0.3051 | Range: [  0.0002,   2.1018]
+    - Latent Grid:                  Runs: 1  | Std Dev:   0.0230 | Range: [  0.1164,   0.2288]
+    - Range Coverage %:             [Lower Bound:   94.5%] [Upper Bound:   10.9%]
+
+  ### Stat: 'standard' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  69.7335 | Range: [-99.9000,  96.5580]
+    - Latent Grid:                  Runs: 2  | Std Dev:  63.8775 | Range: [-99.6735,  94.7977]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:   99.1%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  69.0222 | Range: [-99.9000,  97.9706]
+    - Latent Grid:                  Runs: 2  | Std Dev:  58.8041 | Range: [-82.6474,  89.6147]
+    - Range Coverage %:             [Lower Bound:   91.3%] [Upper Bound:   95.8%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.0594 | Range: [-99.9000,  94.1708]
+    - Latent Grid:                  Runs: 3  | Std Dev:  66.3549 | Range: [-99.8478,  95.7481]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.8%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2238 | Range: [-99.9000,  94.1157]
+    - Latent Grid:                  Runs: 3  | Std Dev:  61.7521 | Range: [-99.7925,  97.0735]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:  101.5%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2195 | Range: [-99.9000,  94.3271]
+    - Latent Grid:                  Runs: 3  | Std Dev:  60.5558 | Range: [-98.0614,  97.1520]
+    - Range Coverage %:             [Lower Bound:   99.1%] [Upper Bound:  101.5%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  63.3337 | Range: [-99.9000,  93.4210]
+    - Latent Grid:                  Runs: 1  | Std Dev:  10.7496 | Range: [-99.9000,   8.1376]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   55.9%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.01, Dim=2
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 5/27 collapsed runs.
+  Breakdown by Policy Size:
+    - small  : 0 run(s)
+    - medium : 0 run(s)
+    - large  : 5 run(s)
+  Breakdown by Dataset Size:
+    - 10000 : 1 run(s)
+    - 50000 : 1 run(s)
+    - 100000: 3 run(s)
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  66.0514 | Range: [  0.0000, 470.6891]
+    - Latent Grid:                  Runs: 3  | Std Dev:  54.7125 | Range: [  0.0000, 404.0834]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   85.8%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  68.5954 | Range: [  0.0000, 463.0439]
+    - Latent Grid:                  Runs: 3  | Std Dev:  71.7037 | Range: [  0.0000, 415.2367]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   89.7%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  68.1741 | Range: [  0.0000, 570.3842]
+    - Latent Grid:                  Runs: 3  | Std Dev:  62.7603 | Range: [  0.0000, 395.6030]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   69.4%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.8879 | Range: [  0.0000, 867.6180]
+    - Latent Grid:                  Runs: 3  | Std Dev:  64.4602 | Range: [  0.0000, 439.4230]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   50.6%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1767 | Range: [  0.0000, 878.6926]
+    - Latent Grid:                  Runs: 3  | Std Dev:  61.4247 | Range: [  0.0000, 444.5854]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   50.6%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.6368 | Range: [  0.0000, 856.9798]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.7671 | Range: [  0.0000, 439.9775]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   51.3%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  60.8577 | Range: [  0.0000, 534.8776]
+    - Latent Grid:                  Runs: 2  | Std Dev:  26.1329 | Range: [ 15.5975, 116.8635]
+    - Range Coverage %:             [Lower Bound:   97.1%] [Upper Bound:   21.8%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  61.0197 | Range: [  0.0000, 878.7670]
+    - Latent Grid:                  Runs: 2  | Std Dev:  20.7322 | Range: [  0.0000, 156.9570]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   17.9%]
+
+  ### Stat: 'left' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.5952 | Range: [-99.8988,  98.7990]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.5027 | Range: [-99.7290,  98.8380]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1055 | Range: [-99.8990,  98.6736]
+    - Latent Grid:                  Runs: 3  | Std Dev:  54.2751 | Range: [-99.8990,  99.0138]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.2%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1666 | Range: [-99.8990,  99.1145]
+    - Latent Grid:                  Runs: 3  | Std Dev:  55.3570 | Range: [-94.5240,  98.6215]
+    - Range Coverage %:             [Lower Bound:   97.3%] [Upper Bound:   99.8%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.8464 | Range: [-99.8990,  96.2749]
+    - Latent Grid:                  Runs: 3  | Std Dev:  66.9206 | Range: [-99.8990,  97.1206]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.4%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1028 | Range: [-99.8990,  95.9129]
+    - Latent Grid:                  Runs: 3  | Std Dev:  64.1574 | Range: [-99.8990,  98.0572]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.1%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.4893 | Range: [-99.8990,  96.2536]
+    - Latent Grid:                  Runs: 3  | Std Dev:  56.4075 | Range: [-99.8990,  98.1855]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.0839 | Range: [-99.8990,  95.2714]
+    - Latent Grid:                  Runs: 2  | Std Dev:  54.6945 | Range: [-99.8990,  93.4792]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.1%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.3412 | Range: [-99.8990,  95.3621]
+    - Latent Grid:                  Runs: 2  | Std Dev:  18.5134 | Range: [-99.8990,  76.6201]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   90.4%]
+
+  ### Stat: 'length' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 339.6313 | Range: [ 68.7241, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 285.2660 | Range: [117.7619, 999.0000]
+    - Range Coverage %:             [Lower Bound:   94.7%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 335.9237 | Range: [ 69.2014, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 346.1325 | Range: [101.5000, 999.0000]
+    - Range Coverage %:             [Lower Bound:   96.5%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 333.2621 | Range: [ 67.6803, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 231.3590 | Range: [143.6087, 999.0000]
+    - Range Coverage %:             [Lower Bound:   91.8%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.0468 | Range: [ 65.8808, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 355.2897 | Range: [ 84.6610, 999.0000]
+    - Range Coverage %:             [Lower Bound:   98.0%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 304.1934 | Range: [ 65.8742, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 337.7394 | Range: [ 67.0811, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.9050 | Range: [ 65.8675, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 324.6441 | Range: [ 95.0673, 999.0000]
+    - Range Coverage %:             [Lower Bound:   96.9%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 294.3052 | Range: [ 65.9735, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev: 358.1497 | Range: [ 79.7059, 999.0000]
+    - Range Coverage %:             [Lower Bound:   98.5%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 295.8028 | Range: [ 65.9073, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev:  61.7651 | Range: [321.9677, 999.0000]
+    - Range Coverage %:             [Lower Bound:   72.6%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3153 | Range: [  0.0000,   1.9892]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.1994 | Range: [  0.0001,   1.4608]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   73.4%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3346 | Range: [  0.0000,   2.0558]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3506 | Range: [  0.0000,   1.7248]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   83.9%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3306 | Range: [  0.0000,   2.0831]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3023 | Range: [  0.0000,   1.5929]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   76.5%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3090 | Range: [  0.0000,   2.0720]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3013 | Range: [  0.0000,   2.0246]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   97.7%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3039 | Range: [  0.0000,   2.0827]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3144 | Range: [  0.0000,   1.9817]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   95.2%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3071 | Range: [  0.0000,   2.0879]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2650 | Range: [  0.0001,   1.7548]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   84.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.2964 | Range: [  0.0002,   2.0495]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.0247 | Range: [  0.0513,   0.1961]
+    - Range Coverage %:             [Lower Bound:   97.5%] [Upper Bound:    9.6%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.2902 | Range: [  0.0002,   2.0678]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.0699 | Range: [  0.0010,   0.8566]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   41.4%]
+
+  ### Stat: 'standard' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.5830 | Range: [-99.9000,  96.5580]
+    - Latent Grid:                  Runs: 3  | Std Dev:  63.6992 | Range: [-99.8913,  98.1853]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.8%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.5254 | Range: [-99.9000,  97.9706]
+    - Latent Grid:                  Runs: 3  | Std Dev:  66.0449 | Range: [-99.9000,  96.7264]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.4%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.1416 | Range: [-99.9000,  98.6530]
+    - Latent Grid:                  Runs: 3  | Std Dev:  51.2258 | Range: [-97.4792,  97.6627]
+    - Range Coverage %:             [Lower Bound:   98.8%] [Upper Bound:   99.5%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.0594 | Range: [-99.9000,  94.1708]
+    - Latent Grid:                  Runs: 3  | Std Dev:  71.5759 | Range: [-99.9000,  95.8122]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.8%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2238 | Range: [-99.9000,  94.1157]
+    - Latent Grid:                  Runs: 3  | Std Dev:  69.6914 | Range: [-99.9000,  96.7864]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.4%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2195 | Range: [-99.9000,  94.3271]
+    - Latent Grid:                  Runs: 3  | Std Dev:  64.3117 | Range: [-99.9000,  96.6431]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.2%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.7185 | Range: [-99.9000,  93.4154]
+    - Latent Grid:                  Runs: 2  | Std Dev:  75.2454 | Range: [-99.9000,  92.0294]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.3%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  63.1748 | Range: [-99.9000,  93.4163]
+    - Latent Grid:                  Runs: 2  | Std Dev:  17.4265 | Range: [-99.9000,  67.4200]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   86.6%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.01, Dim=3
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 3/27 collapsed runs.
+  Breakdown by Policy Size:
+    - small  : 0 run(s)
+    - medium : 0 run(s)
+    - large  : 3 run(s)
+  Breakdown by Dataset Size:
+    - 10000 : 1 run(s)
+    - 50000 : 1 run(s)
+    - 100000: 1 run(s)
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  66.0514 | Range: [  0.0000, 470.6891]
+    - Latent Grid:                  Runs: 3  | Std Dev:  65.6866 | Range: [  0.0000, 425.5289]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   90.4%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  68.5954 | Range: [  0.0000, 463.0439]
+    - Latent Grid:                  Runs: 3  | Std Dev:  56.0839 | Range: [  0.0000, 473.7449]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.3%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  68.1741 | Range: [  0.0000, 570.3842]
+    - Latent Grid:                  Runs: 3  | Std Dev:  75.6008 | Range: [  0.0000, 422.2099]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   74.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.8879 | Range: [  0.0000, 867.6180]
+    - Latent Grid:                  Runs: 3  | Std Dev:  57.5110 | Range: [  0.0000, 517.2414]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   59.6%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1767 | Range: [  0.0000, 878.6926]
+    - Latent Grid:                  Runs: 3  | Std Dev:  68.9341 | Range: [  0.0000, 462.8880]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   52.7%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.6368 | Range: [  0.0000, 856.9798]
+    - Latent Grid:                  Runs: 3  | Std Dev:  66.5243 | Range: [  0.0000, 405.0267]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   47.3%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  60.8577 | Range: [  0.0000, 534.8776]
+    - Latent Grid:                  Runs: 2  | Std Dev:  18.3093 | Range: [  3.2505, 363.9791]
+    - Range Coverage %:             [Lower Bound:   99.4%] [Upper Bound:   68.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.1480 | Range: [  0.0000, 878.7670]
+    - Latent Grid:                  Runs: 2  | Std Dev:  33.3034 | Range: [  1.9454, 373.2086]
+    - Range Coverage %:             [Lower Bound:   99.8%] [Upper Bound:   42.5%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  60.2955 | Range: [  0.0000, 864.7202]
+    - Latent Grid:                  Runs: 2  | Std Dev:  26.0302 | Range: [  0.0000, 271.5994]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   31.4%]
+
+  ### Stat: 'left' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.5952 | Range: [-99.8988,  98.7990]
+    - Latent Grid:                  Runs: 3  | Std Dev:  60.4748 | Range: [-99.8947,  98.7234]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1055 | Range: [-99.8990,  98.6736]
+    - Latent Grid:                  Runs: 3  | Std Dev:  55.9114 | Range: [-99.8878,  99.0945]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.2%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1666 | Range: [-99.8990,  99.1145]
+    - Latent Grid:                  Runs: 3  | Std Dev:  65.9132 | Range: [-99.8990,  98.7694]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.8%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.8464 | Range: [-99.8990,  96.2749]
+    - Latent Grid:                  Runs: 3  | Std Dev:  62.4900 | Range: [-99.8990,  96.6343]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.2%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1028 | Range: [-99.8990,  95.9129]
+    - Latent Grid:                  Runs: 3  | Std Dev:  65.9262 | Range: [-99.8990,  97.4645]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.8%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.4893 | Range: [-99.8990,  96.2536]
+    - Latent Grid:                  Runs: 3  | Std Dev:  57.3824 | Range: [-99.8990,  98.4231]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.1%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.0839 | Range: [-99.8990,  95.2714]
+    - Latent Grid:                  Runs: 2  | Std Dev:  29.0536 | Range: [-99.8990,  91.0900]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   97.9%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.3498 | Range: [-99.8990,  95.3824]
+    - Latent Grid:                  Runs: 2  | Std Dev:  44.8727 | Range: [-99.8990,  96.3800]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.5%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.2166 | Range: [-99.8990,  95.7471]
+    - Latent Grid:                  Runs: 2  | Std Dev:  37.0388 | Range: [-99.8990,  89.4700]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   96.8%]
+
+  ### Stat: 'length' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 339.6313 | Range: [ 68.7241, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 353.9391 | Range: [ 74.6692, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.4%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 335.9237 | Range: [ 69.2014, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 345.0143 | Range: [ 69.8732, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 333.2621 | Range: [ 67.6803, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 359.0990 | Range: [ 69.2361, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.8%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.0468 | Range: [ 65.8808, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 249.5827 | Range: [ 69.2153, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.6%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 304.1934 | Range: [ 65.8742, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 330.6447 | Range: [ 66.1589, 999.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.9050 | Range: [ 65.8675, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 296.0525 | Range: [ 71.6043, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.4%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 294.3052 | Range: [ 65.9735, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev:  12.5784 | Range: [ 96.7476, 999.0000]
+    - Range Coverage %:             [Lower Bound:   96.7%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 293.2542 | Range: [ 66.0132, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev:  66.7639 | Range: [120.3133, 999.0000]
+    - Range Coverage %:             [Lower Bound:   94.2%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 293.9669 | Range: [ 65.8543, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev:  16.3341 | Range: [185.0816, 999.0000]
+    - Range Coverage %:             [Lower Bound:   87.2%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3153 | Range: [  0.0000,   1.9892]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3112 | Range: [  0.0000,   2.0195]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.5%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3346 | Range: [  0.0000,   2.0558]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2887 | Range: [  0.0000,   1.9276]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   93.8%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3306 | Range: [  0.0000,   2.0831]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3869 | Range: [  0.0001,   1.9823]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   95.2%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3090 | Range: [  0.0000,   2.0720]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2940 | Range: [  0.0000,   2.0769]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.2%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3039 | Range: [  0.0000,   2.0827]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3156 | Range: [  0.0000,   1.9668]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   94.4%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3071 | Range: [  0.0000,   2.0879]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2942 | Range: [  0.0000,   1.8332]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   87.8%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.2964 | Range: [  0.0002,   2.0495]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.0310 | Range: [  0.0165,   1.7137]
+    - Range Coverage %:             [Lower Bound:   99.2%] [Upper Bound:   83.6%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.2990 | Range: [  0.0002,   2.0907]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.1853 | Range: [  0.0205,   1.6385]
+    - Range Coverage %:             [Lower Bound:   99.0%] [Upper Bound:   78.4%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.2984 | Range: [  0.0001,   2.0973]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.0850 | Range: [  0.0013,   1.8982]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:   90.5%]
+
+  ### Stat: 'standard' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.5830 | Range: [-99.9000,  96.5580]
+    - Latent Grid:                  Runs: 3  | Std Dev:  68.9145 | Range: [-99.8943,  98.2379]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.9%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.5254 | Range: [-99.9000,  97.9706]
+    - Latent Grid:                  Runs: 3  | Std Dev:  63.6699 | Range: [-99.8885,  98.6141]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.3%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.1416 | Range: [-99.9000,  98.6530]
+    - Latent Grid:                  Runs: 3  | Std Dev:  72.5740 | Range: [-99.9000,  98.0769]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.7%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.0594 | Range: [-99.9000,  94.1708]
+    - Latent Grid:                  Runs: 3  | Std Dev:  57.9757 | Range: [-99.9000,  95.1396]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.5%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2238 | Range: [-99.9000,  94.1157]
+    - Latent Grid:                  Runs: 3  | Std Dev:  70.8545 | Range: [-99.9000,  96.1908]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.1%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2195 | Range: [-99.9000,  94.3271]
+    - Latent Grid:                  Runs: 3  | Std Dev:  64.7348 | Range: [-99.9000,  97.0338]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.4%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.7185 | Range: [-99.9000,  93.4154]
+    - Latent Grid:                  Runs: 2  | Std Dev:   2.6843 | Range: [-99.9000,  90.3456]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   98.4%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.5946 | Range: [-99.9000,  93.4197]
+    - Latent Grid:                  Runs: 2  | Std Dev:  15.1731 | Range: [-99.9000,  87.9687]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   97.2%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.7494 | Range: [-99.9000,  93.4220]
+    - Latent Grid:                  Runs: 2  | Std Dev:   4.1383 | Range: [-99.9000,  81.4736]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   93.8%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.001, Dim=1
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 7/27 collapsed runs.
+  Breakdown by Policy Size:
+    - small  : 4 run(s)
+    - medium : 0 run(s)
+    - large  : 3 run(s)
+  Breakdown by Dataset Size:
+    - 10000 : 2 run(s)
+    - 50000 : 2 run(s)
+    - 100000: 3 run(s)
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  61.9393 | Range: [  0.0000, 358.1716]
+    - Latent Grid:                  Runs: 1  | Std Dev:  53.5028 | Range: [  0.0000, 199.9997]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   55.8%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  68.5954 | Range: [  0.0000, 463.0439]
+    - Latent Grid:                  Runs: 3  | Std Dev:  51.5970 | Range: [  0.0000, 169.6420]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   36.6%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  68.9553 | Range: [  0.0000, 570.3842]
+    - Latent Grid:                  Runs: 1  | Std Dev:  77.4092 | Range: [  0.0000, 392.1101]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   68.7%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.8879 | Range: [  0.0000, 867.6180]
+    - Latent Grid:                  Runs: 3  | Std Dev:  64.4157 | Range: [  0.0000, 359.4895]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   41.4%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1767 | Range: [  0.0000, 878.6926]
+    - Latent Grid:                  Runs: 3  | Std Dev:  62.3104 | Range: [  0.0000, 385.4536]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   43.9%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.6368 | Range: [  0.0000, 856.9798]
+    - Latent Grid:                  Runs: 3  | Std Dev:  56.8568 | Range: [  0.0000, 268.7422]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   31.4%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.2652 | Range: [  0.0000, 534.8776]
+    - Latent Grid:                  Runs: 3  | Std Dev:  56.5296 | Range: [  0.0000, 227.4384]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   42.5%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  58.5302 | Range: [  0.0000, 845.5757]
+    - Latent Grid:                  Runs: 1  | Std Dev:  36.9353 | Range: [  0.0000, 152.0476]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   18.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  60.2955 | Range: [  0.0000, 864.7202]
+    - Latent Grid:                  Runs: 2  | Std Dev:  78.8912 | Range: [  0.0000, 401.0771]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   46.4%]
+
+  ### Stat: 'left' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  62.9395 | Range: [-99.8942,  97.2204]
+    - Latent Grid:                  Runs: 1  | Std Dev:  56.8374 | Range: [-81.5584,  94.9189]
+    - Range Coverage %:             [Lower Bound:   90.7%] [Upper Bound:   98.8%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1055 | Range: [-99.8990,  98.6736]
+    - Latent Grid:                  Runs: 3  | Std Dev:  60.3171 | Range: [-95.4525,  97.3550]
+    - Range Coverage %:             [Lower Bound:   97.8%] [Upper Bound:   99.3%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  64.5946 | Range: [-99.8990,  98.7665]
+    - Latent Grid:                  Runs: 1  | Std Dev:  67.6617 | Range: [-73.6723,  97.2740]
+    - Range Coverage %:             [Lower Bound:   86.8%] [Upper Bound:   99.2%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.8464 | Range: [-99.8990,  96.2749]
+    - Latent Grid:                  Runs: 3  | Std Dev:  58.0794 | Range: [-94.9193,  97.7333]
+    - Range Coverage %:             [Lower Bound:   97.5%] [Upper Bound:  100.7%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1028 | Range: [-99.8990,  95.9129]
+    - Latent Grid:                  Runs: 3  | Std Dev:  66.5631 | Range: [-99.8990,  97.9572]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.0%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.4893 | Range: [-99.8990,  96.2536]
+    - Latent Grid:                  Runs: 3  | Std Dev:  64.5833 | Range: [-99.8990,  98.2239]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.2790 | Range: [-99.8990,  95.2714]
+    - Latent Grid:                  Runs: 3  | Std Dev:  71.8520 | Range: [-99.8990,  93.2430]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  62.3648 | Range: [-99.8990,  95.3579]
+    - Latent Grid:                  Runs: 1  | Std Dev:  43.4154 | Range: [-99.8990,  97.5129]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.1%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.2166 | Range: [-99.8990,  95.7471]
+    - Latent Grid:                  Runs: 2  | Std Dev:  49.8623 | Range: [-43.4574,  97.7316]
+    - Range Coverage %:             [Lower Bound:   71.2%] [Upper Bound:  101.0%]
+
+  ### Stat: 'length' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev: 347.1857 | Range: [ 68.7241, 999.0000]
+    - Latent Grid:                  Runs: 1  | Std Dev: 128.5547 | Range: [585.5000, 999.0000]
+    - Range Coverage %:             [Lower Bound:   44.4%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 335.9237 | Range: [ 69.2014, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 282.6568 | Range: [135.7123, 999.0000]
+    - Range Coverage %:             [Lower Bound:   92.8%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 1  | Std Dev: 331.7630 | Range: [ 69.0000, 999.0000]
+    - Latent Grid:                  Runs: 1  | Std Dev: 383.8953 | Range: [147.1493, 999.0000]
+    - Range Coverage %:             [Lower Bound:   91.6%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.0468 | Range: [ 65.8808, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 342.6693 | Range: [ 95.4272, 999.0000]
+    - Range Coverage %:             [Lower Bound:   96.8%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 304.1934 | Range: [ 65.8742, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 287.7914 | Range: [ 88.8571, 999.0000]
+    - Range Coverage %:             [Lower Bound:   97.5%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.9050 | Range: [ 65.8675, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 282.2987 | Range: [100.0707, 999.0000]
+    - Range Coverage %:             [Lower Bound:   96.3%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 290.4666 | Range: [ 65.9338, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 340.5425 | Range: [104.6526, 999.0000]
+    - Range Coverage %:             [Lower Bound:   95.9%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev: 299.8784 | Range: [ 65.9073, 999.0000]
+    - Latent Grid:                  Runs: 1  | Std Dev:  57.4064 | Range: [422.0435, 999.0000]
+    - Range Coverage %:             [Lower Bound:   61.8%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 293.9669 | Range: [ 65.8543, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev: 257.6204 | Range: [202.1224, 999.0000]
+    - Range Coverage %:             [Lower Bound:   85.4%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:   0.3070 | Range: [  0.0001,   1.9112]
+    - Latent Grid:                  Runs: 1  | Std Dev:   0.3709 | Range: [  0.0087,   1.4480]
+    - Range Coverage %:             [Lower Bound:   99.5%] [Upper Bound:   75.8%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3346 | Range: [  0.0000,   2.0558]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.1665 | Range: [  0.0033,   0.8139]
+    - Range Coverage %:             [Lower Bound:   99.8%] [Upper Bound:   39.6%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:   0.3289 | Range: [  0.0000,   2.0773]
+    - Latent Grid:                  Runs: 1  | Std Dev:   0.4029 | Range: [  0.0004,   1.5165]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   73.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3090 | Range: [  0.0000,   2.0720]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2581 | Range: [  0.0001,   1.7682]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   85.3%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3039 | Range: [  0.0000,   2.0827]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3240 | Range: [  0.0001,   1.8973]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   91.1%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3071 | Range: [  0.0000,   2.0879]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.1911 | Range: [  0.0002,   1.3091]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   62.7%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.2873 | Range: [  0.0002,   2.0495]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.4420 | Range: [  0.0004,   1.7714]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   86.4%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:   0.2805 | Range: [  0.0003,   2.0457]
+    - Latent Grid:                  Runs: 1  | Std Dev:   0.0618 | Range: [  0.0004,   0.3678]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   18.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.2984 | Range: [  0.0001,   2.0973]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.3977 | Range: [  0.0002,   1.5159]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   72.3%]
+
+  ### Stat: 'standard' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  70.4341 | Range: [-99.8986,  96.5580]
+    - Latent Grid:                  Runs: 1  | Std Dev:  21.2161 | Range: [-41.5584,  48.8305]
+    - Range Coverage %:             [Lower Bound:   70.3%] [Upper Bound:   75.7%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.5254 | Range: [-99.9000,  97.9706]
+    - Latent Grid:                  Runs: 3  | Std Dev:  64.2680 | Range: [-99.8918,  92.5746]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   97.3%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  69.1766 | Range: [-99.9000,  97.9641]
+    - Latent Grid:                  Runs: 1  | Std Dev:  67.7508 | Range: [-73.6726,  95.1337]
+    - Range Coverage %:             [Lower Bound:   86.7%] [Upper Bound:   98.6%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.0594 | Range: [-99.9000,  94.1708]
+    - Latent Grid:                  Runs: 3  | Std Dev:  67.3862 | Range: [-99.8993,  97.2081]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.6%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2238 | Range: [-99.9000,  94.1157]
+    - Latent Grid:                  Runs: 3  | Std Dev:  68.8597 | Range: [-99.9000,  96.9379]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.5%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2195 | Range: [-99.9000,  94.3271]
+    - Latent Grid:                  Runs: 3  | Std Dev:  68.2126 | Range: [-99.9000,  97.4803]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.6%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.9313 | Range: [-99.9000,  93.4158]
+    - Latent Grid:                  Runs: 3  | Std Dev:  72.2718 | Range: [-99.9000,  89.5399]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   98.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  64.1449 | Range: [-99.9000,  93.4163]
+    - Latent Grid:                  Runs: 1  | Std Dev:  30.1732 | Range: [-99.9000,  95.4720]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.1%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.7494 | Range: [-99.9000,  93.4220]
+    - Latent Grid:                  Runs: 2  | Std Dev:  46.3810 | Range: [-61.7724,  96.8385]
+    - Range Coverage %:             [Lower Bound:   80.3%] [Upper Bound:  101.8%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.001, Dim=2
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 1/27 collapsed runs.
+  Breakdown by Policy Size:
+    - small  : 1 run(s)
+    - medium : 0 run(s)
+    - large  : 0 run(s)
+  Breakdown by Dataset Size:
+    - 10000 : 0 run(s)
+    - 50000 : 0 run(s)
+    - 100000: 1 run(s)
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  66.0514 | Range: [  0.0000, 470.6891]
+    - Latent Grid:                  Runs: 3  | Std Dev:  62.1600 | Range: [  0.0000, 409.2872]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   87.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  68.5954 | Range: [  0.0000, 463.0439]
+    - Latent Grid:                  Runs: 3  | Std Dev:  44.6884 | Range: [  0.0000, 209.0052]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   45.1%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  67.7795 | Range: [  0.0000, 471.2663]
+    - Latent Grid:                  Runs: 2  | Std Dev:  71.4558 | Range: [  0.0000, 452.1794]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   95.9%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.8879 | Range: [  0.0000, 867.6180]
+    - Latent Grid:                  Runs: 3  | Std Dev:  84.4830 | Range: [  0.0000, 440.4865]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   50.8%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1767 | Range: [  0.0000, 878.6926]
+    - Latent Grid:                  Runs: 3  | Std Dev:  67.6658 | Range: [  0.0000, 425.3728]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   48.4%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.6368 | Range: [  0.0000, 856.9798]
+    - Latent Grid:                  Runs: 3  | Std Dev:  87.5497 | Range: [  0.0000, 758.3520]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   88.5%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.2652 | Range: [  0.0000, 534.8776]
+    - Latent Grid:                  Runs: 3  | Std Dev:  45.8728 | Range: [  0.0000, 430.7221]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   80.5%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.9738 | Range: [  0.0000, 878.7670]
+    - Latent Grid:                  Runs: 3  | Std Dev:  41.1336 | Range: [  0.0000, 311.5451]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   35.5%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.3177 | Range: [  0.0000, 864.7202]
+    - Latent Grid:                  Runs: 3  | Std Dev:  65.4852 | Range: [  0.0000, 426.4207]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   49.3%]
+
+  ### Stat: 'left' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.5952 | Range: [-99.8988,  98.7990]
+    - Latent Grid:                  Runs: 3  | Std Dev:  60.8262 | Range: [-99.8726,  99.4273]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.3%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1055 | Range: [-99.8990,  98.6736]
+    - Latent Grid:                  Runs: 3  | Std Dev:  47.1550 | Range: [-99.8510,  97.6775]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.5%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  63.9512 | Range: [-99.8990,  99.1145]
+    - Latent Grid:                  Runs: 2  | Std Dev:  72.7653 | Range: [-99.8990,  98.4507]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.7%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.8464 | Range: [-99.8990,  96.2749]
+    - Latent Grid:                  Runs: 3  | Std Dev:  67.7774 | Range: [-99.8990,  98.4129]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.1%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1028 | Range: [-99.8990,  95.9129]
+    - Latent Grid:                  Runs: 3  | Std Dev:  61.6023 | Range: [-99.8990,  97.4811]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.8%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.4893 | Range: [-99.8990,  96.2536]
+    - Latent Grid:                  Runs: 3  | Std Dev:  65.6253 | Range: [-99.8990,  97.5229]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.6%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.2790 | Range: [-99.8990,  95.2714]
+    - Latent Grid:                  Runs: 3  | Std Dev:  48.3384 | Range: [-99.8990,  94.6018]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.7%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.3554 | Range: [-99.8990,  95.3824]
+    - Latent Grid:                  Runs: 3  | Std Dev:  42.0513 | Range: [-99.8990,  96.9394]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.8%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.4470 | Range: [-99.8990,  95.7471]
+    - Latent Grid:                  Runs: 3  | Std Dev:  62.9137 | Range: [-99.8990,  98.2937]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.3%]
+
+  ### Stat: 'length' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 339.6313 | Range: [ 68.7241, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 301.8861 | Range: [ 85.6724, 999.0000]
+    - Range Coverage %:             [Lower Bound:   98.2%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 335.9237 | Range: [ 69.2014, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 187.8620 | Range: [106.8065, 999.0000]
+    - Range Coverage %:             [Lower Bound:   96.0%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 334.0065 | Range: [ 67.6803, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev: 333.5752 | Range: [ 99.4600, 999.0000]
+    - Range Coverage %:             [Lower Bound:   96.6%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.0468 | Range: [ 65.8808, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 384.4159 | Range: [ 69.1181, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.7%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 304.1934 | Range: [ 65.8742, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 332.0243 | Range: [ 69.7902, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.6%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.9050 | Range: [ 65.8675, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 386.9858 | Range: [ 67.3041, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.8%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 290.4666 | Range: [ 65.9338, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 246.1093 | Range: [ 69.7343, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.6%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 295.5061 | Range: [ 65.9073, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 121.0484 | Range: [ 76.7615, 999.0000]
+    - Range Coverage %:             [Lower Bound:   98.8%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 294.9359 | Range: [ 65.8543, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 344.3417 | Range: [ 66.7181, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3153 | Range: [  0.0000,   1.9892]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2186 | Range: [  0.0004,   1.3290]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   66.8%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3346 | Range: [  0.0000,   2.0558]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.1614 | Range: [  0.0002,   1.5247]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   74.2%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.3314 | Range: [  0.0000,   2.0831]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.4104 | Range: [  0.0000,   1.9969]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   95.9%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3090 | Range: [  0.0000,   2.0720]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.4571 | Range: [  0.0000,   2.0913]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.9%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3039 | Range: [  0.0000,   2.0827]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3158 | Range: [  0.0000,   2.0498]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   98.4%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3071 | Range: [  0.0000,   2.0879]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.4670 | Range: [  0.0000,   2.1068]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.9%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.2873 | Range: [  0.0002,   2.0495]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.1909 | Range: [  0.0006,   2.0936]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.2%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.2930 | Range: [  0.0002,   2.0907]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.0930 | Range: [  0.0000,   1.9762]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   94.5%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3006 | Range: [  0.0001,   2.1018]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2953 | Range: [  0.0001,   2.0286]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   96.5%]
+
+  ### Stat: 'standard' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.5830 | Range: [-99.9000,  96.5580]
+    - Latent Grid:                  Runs: 3  | Std Dev:  67.4565 | Range: [-99.8725,  99.0386]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.3%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.5254 | Range: [-99.9000,  97.9706]
+    - Latent Grid:                  Runs: 3  | Std Dev:  52.9531 | Range: [-99.8736,  96.1351]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.1%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  69.1230 | Range: [-99.9000,  98.6530]
+    - Latent Grid:                  Runs: 2  | Std Dev:  67.6782 | Range: [-99.9000,  97.6811]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.5%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.0594 | Range: [-99.9000,  94.1708]
+    - Latent Grid:                  Runs: 3  | Std Dev:  77.5346 | Range: [-99.9000,  96.0780]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2238 | Range: [-99.9000,  94.1157]
+    - Latent Grid:                  Runs: 3  | Std Dev:  69.7011 | Range: [-99.9000,  96.1693]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.1%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2195 | Range: [-99.9000,  94.3271]
+    - Latent Grid:                  Runs: 3  | Std Dev:  77.2795 | Range: [-99.9000,  95.9921]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.9%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.9313 | Range: [-99.9000,  93.4158]
+    - Latent Grid:                  Runs: 3  | Std Dev:  52.9978 | Range: [-99.9000,  93.0305]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.8%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1208 | Range: [-99.9000,  93.4197]
+    - Latent Grid:                  Runs: 3  | Std Dev:  31.5348 | Range: [-99.9000,  97.0344]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.9%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.9452 | Range: [-99.9000,  93.4220]
+    - Latent Grid:                  Runs: 3  | Std Dev:  70.4543 | Range: [-99.9000,  97.4776]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.1%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.001, Dim=3
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 0/27 collapsed runs.
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  66.0514 | Range: [  0.0000, 470.6891]
+    - Latent Grid:                  Runs: 3  | Std Dev:  55.3665 | Range: [  0.0000, 409.7432]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   87.1%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  68.5954 | Range: [  0.0000, 463.0439]
+    - Latent Grid:                  Runs: 3  | Std Dev:  44.1981 | Range: [  0.0000, 428.8016]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   92.6%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  68.1741 | Range: [  0.0000, 570.3842]
+    - Latent Grid:                  Runs: 3  | Std Dev:  49.9314 | Range: [  0.0000, 425.9461]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   74.7%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.8879 | Range: [  0.0000, 867.6180]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.8036 | Range: [  0.0000, 434.5248]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   50.1%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1767 | Range: [  0.0000, 878.6926]
+    - Latent Grid:                  Runs: 3  | Std Dev:  58.7955 | Range: [  0.0000, 448.3107]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   51.0%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.6368 | Range: [  0.0000, 856.9798]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.1043 | Range: [  0.0000, 434.6904]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   50.7%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.2652 | Range: [  0.0000, 534.8776]
+    - Latent Grid:                  Runs: 3  | Std Dev:  47.3519 | Range: [  0.0000, 425.3473]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   79.5%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.9738 | Range: [  0.0000, 878.7670]
+    - Latent Grid:                  Runs: 3  | Std Dev:  51.1539 | Range: [  0.0000, 425.2288]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   48.4%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.3177 | Range: [  0.0000, 864.7202]
+    - Latent Grid:                  Runs: 3  | Std Dev:  50.8387 | Range: [  0.0000, 514.0474]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   59.4%]
+
+  ### Stat: 'left' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.5952 | Range: [-99.8988,  98.7990]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.8887 | Range: [-99.8903,  99.4353]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.3%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1055 | Range: [-99.8990,  98.6736]
+    - Latent Grid:                  Runs: 3  | Std Dev:  57.9419 | Range: [-99.8926,  98.0418]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.7%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1666 | Range: [-99.8990,  99.1145]
+    - Latent Grid:                  Runs: 3  | Std Dev:  60.3355 | Range: [-99.8990,  98.5159]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.7%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.8464 | Range: [-99.8990,  96.2749]
+    - Latent Grid:                  Runs: 3  | Std Dev:  61.3718 | Range: [-99.8990,  97.0859]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.4%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1028 | Range: [-99.8990,  95.9129]
+    - Latent Grid:                  Runs: 3  | Std Dev:  63.2898 | Range: [-99.8990,  96.6640]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.4%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.4893 | Range: [-99.8990,  96.2536]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.2477 | Range: [-99.8990,  97.2773]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.5%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.2790 | Range: [-99.8990,  95.2714]
+    - Latent Grid:                  Runs: 3  | Std Dev:  65.0565 | Range: [-99.8990,  94.9795]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.9%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.3554 | Range: [-99.8990,  95.3824]
+    - Latent Grid:                  Runs: 3  | Std Dev:  55.1872 | Range: [-99.8990,  96.3800]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.5%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.4470 | Range: [-99.8990,  95.7471]
+    - Latent Grid:                  Runs: 3  | Std Dev:  49.3289 | Range: [-99.8990,  97.2604]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.8%]
+
+  ### Stat: 'length' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 339.6313 | Range: [ 68.7241, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 334.3824 | Range: [ 70.1268, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.8%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 335.9237 | Range: [ 69.2014, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 259.7542 | Range: [ 96.6893, 999.0000]
+    - Range Coverage %:             [Lower Bound:   97.0%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 333.2621 | Range: [ 67.6803, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 282.2749 | Range: [ 72.5328, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.5%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.0468 | Range: [ 65.8808, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 290.5188 | Range: [ 73.5037, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.2%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 304.1934 | Range: [ 65.8742, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 311.9402 | Range: [ 65.9139, 999.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.9050 | Range: [ 65.8675, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 254.7938 | Range: [ 66.4400, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 290.4666 | Range: [ 65.9338, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 389.9923 | Range: [ 68.0000, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.8%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 295.5061 | Range: [ 65.9073, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 297.7594 | Range: [ 66.1589, 999.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 294.9359 | Range: [ 65.8543, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 178.7414 | Range: [ 71.7554, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.4%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3153 | Range: [  0.0000,   1.9892]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2511 | Range: [  0.0002,   1.7947]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   90.2%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3346 | Range: [  0.0000,   2.0558]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.1503 | Range: [  0.0000,   1.8839]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   91.6%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3306 | Range: [  0.0000,   2.0831]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2328 | Range: [  0.0000,   1.9684]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   94.5%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3090 | Range: [  0.0000,   2.0720]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3029 | Range: [  0.0000,   2.1040]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.5%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3039 | Range: [  0.0000,   2.0827]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2879 | Range: [  0.0000,   2.1048]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.1%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3071 | Range: [  0.0000,   2.0879]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3001 | Range: [  0.0000,   2.1003]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.6%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.2873 | Range: [  0.0002,   2.0495]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.1550 | Range: [  0.0003,   2.0843]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.7%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.2930 | Range: [  0.0002,   2.0907]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2506 | Range: [  0.0004,   2.0969]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.3%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3006 | Range: [  0.0001,   2.1018]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.1965 | Range: [  0.0000,   2.0757]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   98.8%]
+
+  ### Stat: 'standard' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.5830 | Range: [-99.9000,  96.5580]
+    - Latent Grid:                  Runs: 3  | Std Dev:  69.1629 | Range: [-99.8984,  99.0120]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.2%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.5254 | Range: [-99.9000,  97.9706]
+    - Latent Grid:                  Runs: 3  | Std Dev:  62.1144 | Range: [-99.8926,  98.4612]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.2%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.1416 | Range: [-99.9000,  98.6530]
+    - Latent Grid:                  Runs: 3  | Std Dev:  64.3031 | Range: [-99.8999,  97.6455]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.5%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.0594 | Range: [-99.9000,  94.1708]
+    - Latent Grid:                  Runs: 3  | Std Dev:  64.5933 | Range: [-99.9000,  95.2582]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.6%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2238 | Range: [-99.9000,  94.1157]
+    - Latent Grid:                  Runs: 3  | Std Dev:  68.7345 | Range: [-99.9000,  95.7540]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.8%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2195 | Range: [-99.9000,  94.3271]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.0384 | Range: [-99.9000,  95.7231]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.7%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.9313 | Range: [-99.9000,  93.4158]
+    - Latent Grid:                  Runs: 3  | Std Dev:  82.8578 | Range: [-99.9000,  93.2000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.9%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1208 | Range: [-99.9000,  93.4197]
+    - Latent Grid:                  Runs: 3  | Std Dev:  63.2914 | Range: [-99.9000,  93.4105]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.9452 | Range: [-99.9000,  93.4220]
+    - Latent Grid:                  Runs: 3  | Std Dev:  44.0339 | Range: [-99.9000,  97.2689]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.0%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.0001, Dim=1
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 13/27 collapsed runs.
+  Breakdown by Policy Size:
+    - small  : 8 run(s)
+    - medium : 5 run(s)
+    - large  : 0 run(s)
+  Breakdown by Dataset Size:
+    - 10000 : 4 run(s)
+    - 50000 : 3 run(s)
+    - 100000: 6 run(s)
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  69.5781 | Range: [  0.0000, 463.0439]
+    - Latent Grid:                  Runs: 1  | Std Dev:  33.7730 | Range: [  0.0000, 121.9821]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   26.3%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  66.5297 | Range: [  0.0000, 867.6180]
+    - Latent Grid:                  Runs: 2  | Std Dev:  44.5431 | Range: [  0.0000, 306.5042]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   35.3%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  63.8892 | Range: [  0.0000, 857.9991]
+    - Latent Grid:                  Runs: 2  | Std Dev:  36.0950 | Range: [  0.0000, 152.4285]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   17.8%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.2652 | Range: [  0.0000, 534.8776]
+    - Latent Grid:                  Runs: 3  | Std Dev:  81.3066 | Range: [  0.0000, 416.0296]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   77.8%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.9738 | Range: [  0.0000, 878.7670]
+    - Latent Grid:                  Runs: 3  | Std Dev:  72.8570 | Range: [  0.0000, 399.3831]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   45.4%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.3177 | Range: [  0.0000, 864.7202]
+    - Latent Grid:                  Runs: 3  | Std Dev:  82.0830 | Range: [  0.0000, 360.1158]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   41.6%]
+
+  ### Stat: 'left' ###
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  64.0947 | Range: [-99.8972,  98.6736]
+    - Latent Grid:                  Runs: 1  | Std Dev:  29.0429 | Range: [-24.0600,  81.5988]
+    - Range Coverage %:             [Lower Bound:   61.8%] [Upper Bound:   91.4%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  63.5217 | Range: [-99.8990,  95.6494]
+    - Latent Grid:                  Runs: 2  | Std Dev:  67.7001 | Range: [-97.6517,  94.4298]
+    - Range Coverage %:             [Lower Bound:   98.9%] [Upper Bound:   99.4%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  62.3255 | Range: [-99.8990,  95.7897]
+    - Latent Grid:                  Runs: 2  | Std Dev:  34.9116 | Range: [-99.8986,  58.3162]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   80.9%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.2790 | Range: [-99.8990,  95.2714]
+    - Latent Grid:                  Runs: 3  | Std Dev:  60.6469 | Range: [-99.8990,  98.3484]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.6%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.3554 | Range: [-99.8990,  95.3824]
+    - Latent Grid:                  Runs: 3  | Std Dev:  48.3770 | Range: [-99.7579,  98.2934]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:  101.5%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.4470 | Range: [-99.8990,  95.7471]
+    - Latent Grid:                  Runs: 3  | Std Dev:  63.5812 | Range: [-99.8970,  97.4083]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.8%]
+
+  ### Stat: 'length' ###
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev: 333.0955 | Range: [ 70.0423, 999.0000]
+    - Latent Grid:                  Runs: 1  | Std Dev: 104.2136 | Range: [657.6667, 999.0000]
+    - Range Coverage %:             [Lower Bound:   36.7%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 305.7816 | Range: [ 65.8808, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev: 375.1093 | Range: [174.8947, 999.0000]
+    - Range Coverage %:             [Lower Bound:   88.3%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 302.3399 | Range: [ 65.8742, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev: 147.6475 | Range: [328.8667, 999.0000]
+    - Range Coverage %:             [Lower Bound:   71.8%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 290.4666 | Range: [ 65.9338, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 194.1132 | Range: [251.9211, 999.0000]
+    - Range Coverage %:             [Lower Bound:   80.1%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 295.5061 | Range: [ 65.9073, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 309.7300 | Range: [ 98.8713, 999.0000]
+    - Range Coverage %:             [Lower Bound:   96.5%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 294.9359 | Range: [ 65.8543, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 239.8065 | Range: [180.8909, 999.0000]
+    - Range Coverage %:             [Lower Bound:   87.7%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:   0.3399 | Range: [  0.0000,   2.0558]
+    - Latent Grid:                  Runs: 1  | Std Dev:   0.1297 | Range: [  0.0080,   0.4937]
+    - Range Coverage %:             [Lower Bound:   99.6%] [Upper Bound:   24.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.3147 | Range: [  0.0000,   2.0720]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.1413 | Range: [  0.0015,   0.8590]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:   41.5%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.3020 | Range: [  0.0000,   2.0827]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.0555 | Range: [  0.0053,   0.2475]
+    - Range Coverage %:             [Lower Bound:   99.7%] [Upper Bound:   11.9%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.2873 | Range: [  0.0002,   2.0495]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.4463 | Range: [  0.0001,   2.0209]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   98.6%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.2930 | Range: [  0.0002,   2.0907]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2774 | Range: [  0.0002,   1.4965]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   71.6%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3006 | Range: [  0.0001,   2.1018]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.4893 | Range: [  0.0000,   1.9639]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   93.4%]
+
+  ### Stat: 'standard' ###
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 1  | Std Dev:  69.3088 | Range: [-99.9000,  97.9706]
+    - Latent Grid:                  Runs: 1  | Std Dev:  32.2629 | Range: [-45.6398,  80.7932]
+    - Range Coverage %:             [Lower Bound:   72.6%] [Upper Bound:   91.3%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  65.5368 | Range: [-99.9000,  94.0482]
+    - Latent Grid:                  Runs: 2  | Std Dev:  71.9046 | Range: [-97.6517,  95.7049]
+    - Range Coverage %:             [Lower Bound:   98.8%] [Upper Bound:  100.9%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  64.8556 | Range: [-99.9000,  94.1157]
+    - Latent Grid:                  Runs: 2  | Std Dev:  49.5861 | Range: [-99.8992,  85.6757]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   95.6%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.9313 | Range: [-99.9000,  93.4158]
+    - Latent Grid:                  Runs: 3  | Std Dev:  62.1595 | Range: [-99.9000,  97.4399]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.1%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1208 | Range: [-99.9000,  93.4197]
+    - Latent Grid:                  Runs: 3  | Std Dev:  55.5290 | Range: [-99.9000,  97.1828]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.9%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.9452 | Range: [-99.9000,  93.4220]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.8074 | Range: [-99.8979,  96.9586]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.8%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.0001, Dim=2
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 2/27 collapsed runs.
+  Breakdown by Policy Size:
+    - small  : 2 run(s)
+    - medium : 0 run(s)
+    - large  : 0 run(s)
+  Breakdown by Dataset Size:
+    - 10000 : 1 run(s)
+    - 50000 : 0 run(s)
+    - 100000: 1 run(s)
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  65.3915 | Range: [  0.0000, 398.5367]
+    - Latent Grid:                  Runs: 2  | Std Dev:  13.0308 | Range: [  0.0000,  92.7337]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   23.3%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  68.5954 | Range: [  0.0000, 463.0439]
+    - Latent Grid:                  Runs: 3  | Std Dev:  53.0998 | Range: [  0.0000, 295.4644]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   63.8%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  68.2187 | Range: [  0.0000, 570.3842]
+    - Latent Grid:                  Runs: 2  | Std Dev:  59.6682 | Range: [  0.0000, 392.8954]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   68.9%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.8879 | Range: [  0.0000, 867.6180]
+    - Latent Grid:                  Runs: 3  | Std Dev:  58.2957 | Range: [  0.0000, 397.5811]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   45.8%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1767 | Range: [  0.0000, 878.6926]
+    - Latent Grid:                  Runs: 3  | Std Dev:  47.1246 | Range: [  0.0000, 408.5155]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   46.5%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.6368 | Range: [  0.0000, 856.9798]
+    - Latent Grid:                  Runs: 3  | Std Dev:  55.2473 | Range: [  0.0000, 380.7650]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   44.4%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.2652 | Range: [  0.0000, 534.8776]
+    - Latent Grid:                  Runs: 3  | Std Dev:  56.5703 | Range: [  0.0000, 418.5627]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   78.3%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.9738 | Range: [  0.0000, 878.7670]
+    - Latent Grid:                  Runs: 3  | Std Dev:  63.7969 | Range: [  0.0000, 437.2055]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   49.8%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.3177 | Range: [  0.0000, 864.7202]
+    - Latent Grid:                  Runs: 3  | Std Dev:  81.9556 | Range: [  0.0000, 455.6275]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   52.7%]
+
+  ### Stat: 'left' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  63.7959 | Range: [-99.8942,  98.7990]
+    - Latent Grid:                  Runs: 2  | Std Dev:  16.5484 | Range: [-65.7948,  79.2103]
+    - Range Coverage %:             [Lower Bound:   82.8%] [Upper Bound:   90.1%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1055 | Range: [-99.8990,  98.6736]
+    - Latent Grid:                  Runs: 3  | Std Dev:  45.4099 | Range: [-76.9562,  99.6492]
+    - Range Coverage %:             [Lower Bound:   88.4%] [Upper Bound:  100.5%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  64.2672 | Range: [-99.8990,  99.1145]
+    - Latent Grid:                  Runs: 2  | Std Dev:  60.0709 | Range: [-99.7842,  98.8637]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:   99.9%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.8464 | Range: [-99.8990,  96.2749]
+    - Latent Grid:                  Runs: 3  | Std Dev:  56.5827 | Range: [-99.8989,  98.9906]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.4%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1028 | Range: [-99.8990,  95.9129]
+    - Latent Grid:                  Runs: 3  | Std Dev:  66.7483 | Range: [-99.8982,  99.0520]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.6%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.4893 | Range: [-99.8990,  96.2536]
+    - Latent Grid:                  Runs: 3  | Std Dev:  48.5946 | Range: [-99.8990,  99.2499]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.5%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.2790 | Range: [-99.8990,  95.2714]
+    - Latent Grid:                  Runs: 3  | Std Dev:  55.1594 | Range: [-99.8990,  97.1489]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.3554 | Range: [-99.8990,  95.3824]
+    - Latent Grid:                  Runs: 3  | Std Dev:  64.5213 | Range: [-99.8990,  97.4033]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.4470 | Range: [-99.8990,  95.7471]
+    - Latent Grid:                  Runs: 3  | Std Dev:  69.1321 | Range: [-99.8990,  97.0259]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.7%]
+
+  ### Stat: 'length' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 339.5523 | Range: [ 68.7241, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev:   8.1867 | Range: [882.9091, 999.0000]
+    - Range Coverage %:             [Lower Bound:   12.5%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 335.9237 | Range: [ 69.2014, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 174.4714 | Range: [180.9818, 999.0000]
+    - Range Coverage %:             [Lower Bound:   88.0%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 333.2047 | Range: [ 69.0000, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev: 183.3802 | Range: [164.5333, 999.0000]
+    - Range Coverage %:             [Lower Bound:   89.7%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.0468 | Range: [ 65.8808, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 371.2384 | Range: [ 98.6634, 999.0000]
+    - Range Coverage %:             [Lower Bound:   96.5%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 304.1934 | Range: [ 65.8742, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 333.9348 | Range: [106.2128, 999.0000]
+    - Range Coverage %:             [Lower Bound:   95.7%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.9050 | Range: [ 65.8675, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 296.4880 | Range: [ 93.3178, 999.0000]
+    - Range Coverage %:             [Lower Bound:   97.1%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 290.4666 | Range: [ 65.9338, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 236.4393 | Range: [ 71.2571, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.4%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 295.5061 | Range: [ 65.9073, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 360.7713 | Range: [ 68.0753, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.8%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 294.9359 | Range: [ 65.8543, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 350.9662 | Range: [ 71.8768, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.4%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.3117 | Range: [  0.0001,   1.9892]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.0624 | Range: [  0.0017,   0.4565]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:   22.9%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3346 | Range: [  0.0000,   2.0558]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2329 | Range: [  0.0004,   1.2953]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   63.0%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.3274 | Range: [  0.0000,   2.0831]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.3399 | Range: [  0.0019,   1.9025]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:   91.3%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3090 | Range: [  0.0000,   2.0720]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2354 | Range: [  0.0001,   1.7278]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   83.4%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3039 | Range: [  0.0000,   2.0827]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2253 | Range: [  0.0000,   1.8688]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   89.7%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3071 | Range: [  0.0000,   2.0879]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.1804 | Range: [  0.0000,   1.9459]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   93.2%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.2873 | Range: [  0.0002,   2.0495]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2216 | Range: [  0.0000,   1.8674]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   91.1%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.2930 | Range: [  0.0002,   2.0907]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3037 | Range: [  0.0000,   2.0920]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.1%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3006 | Range: [  0.0001,   2.1018]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.4614 | Range: [  0.0000,   2.0921]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.5%]
+
+  ### Stat: 'standard' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  69.7335 | Range: [-99.9000,  96.5580]
+    - Latent Grid:                  Runs: 2  | Std Dev:  12.7475 | Range: [-65.7948,  48.4126]
+    - Range Coverage %:             [Lower Bound:   82.6%] [Upper Bound:   75.5%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.5254 | Range: [-99.9000,  97.9706]
+    - Latent Grid:                  Runs: 3  | Std Dev:  38.1364 | Range: [-81.0556,  98.8891]
+    - Range Coverage %:             [Lower Bound:   90.5%] [Upper Bound:  100.5%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  69.1603 | Range: [-99.9000,  98.2552]
+    - Latent Grid:                  Runs: 2  | Std Dev:  50.1797 | Range: [-99.7841,  97.4151]
+    - Range Coverage %:             [Lower Bound:   99.9%] [Upper Bound:   99.6%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.0594 | Range: [-99.9000,  94.1708]
+    - Latent Grid:                  Runs: 3  | Std Dev:  73.9793 | Range: [-99.9000,  98.0766]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2238 | Range: [-99.9000,  94.1157]
+    - Latent Grid:                  Runs: 3  | Std Dev:  74.9973 | Range: [-99.8989,  97.7474]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.9%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2195 | Range: [-99.9000,  94.3271]
+    - Latent Grid:                  Runs: 3  | Std Dev:  70.3582 | Range: [-99.9000,  98.8231]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.3%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.9313 | Range: [-99.9000,  93.4158]
+    - Latent Grid:                  Runs: 3  | Std Dev:  58.3403 | Range: [-99.9000,  95.6663]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.2%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1208 | Range: [-99.9000,  93.4197]
+    - Latent Grid:                  Runs: 3  | Std Dev:  74.1303 | Range: [-99.9000,  96.0392]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.4%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.9452 | Range: [-99.9000,  93.4220]
+    - Latent Grid:                  Runs: 3  | Std Dev:  74.3357 | Range: [-99.9000,  95.2989]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.0%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.0001, Dim=3
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 1/27 collapsed runs.
+  Breakdown by Policy Size:
+    - small  : 1 run(s)
+    - medium : 0 run(s)
+    - large  : 0 run(s)
+  Breakdown by Dataset Size:
+    - 10000 : 1 run(s)
+    - 50000 : 0 run(s)
+    - 100000: 0 run(s)
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  65.3915 | Range: [  0.0000, 398.5367]
+    - Latent Grid:                  Runs: 2  | Std Dev:  15.4755 | Range: [  0.0000, 135.8974]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   34.1%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  68.5954 | Range: [  0.0000, 463.0439]
+    - Latent Grid:                  Runs: 3  | Std Dev:  31.7472 | Range: [  0.0000, 375.1208]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   81.0%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  68.1741 | Range: [  0.0000, 570.3842]
+    - Latent Grid:                  Runs: 3  | Std Dev:  45.8605 | Range: [  0.0000, 302.6610]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   53.1%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.8879 | Range: [  0.0000, 867.6180]
+    - Latent Grid:                  Runs: 3  | Std Dev:  61.0169 | Range: [  0.0000, 425.5543]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   49.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1767 | Range: [  0.0000, 878.6926]
+    - Latent Grid:                  Runs: 3  | Std Dev:  60.0367 | Range: [  0.0000, 425.5932]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   48.4%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.6368 | Range: [  0.0000, 856.9798]
+    - Latent Grid:                  Runs: 3  | Std Dev:  67.3916 | Range: [  0.0000, 429.5123]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   50.1%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.2652 | Range: [  0.0000, 534.8776]
+    - Latent Grid:                  Runs: 3  | Std Dev:  62.2027 | Range: [  0.0000, 440.6649]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   82.4%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.9738 | Range: [  0.0000, 878.7670]
+    - Latent Grid:                  Runs: 3  | Std Dev:  56.1889 | Range: [  0.0000, 464.6892]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   52.9%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  60.3177 | Range: [  0.0000, 864.7202]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.3104 | Range: [  0.0000, 861.7264]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.7%]
+
+  ### Stat: 'left' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  63.7959 | Range: [-99.8942,  98.7990]
+    - Latent Grid:                  Runs: 2  | Std Dev:  21.1695 | Range: [-86.0543,  98.7331]
+    - Range Coverage %:             [Lower Bound:   93.0%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1055 | Range: [-99.8990,  98.6736]
+    - Latent Grid:                  Runs: 3  | Std Dev:  34.9202 | Range: [-95.4747,  99.5717]
+    - Range Coverage %:             [Lower Bound:   97.8%] [Upper Bound:  100.5%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  64.1666 | Range: [-99.8990,  99.1145]
+    - Latent Grid:                  Runs: 3  | Std Dev:  47.4568 | Range: [-99.8990,  99.3428]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.1%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.8464 | Range: [-99.8990,  96.2749]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.3725 | Range: [-99.8990,  99.1235]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.5%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1028 | Range: [-99.8990,  95.9129]
+    - Latent Grid:                  Runs: 3  | Std Dev:  63.8422 | Range: [-99.8990,  99.0783]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.6%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.4893 | Range: [-99.8990,  96.2536]
+    - Latent Grid:                  Runs: 3  | Std Dev:  61.5933 | Range: [-99.8990,  98.9713]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.4%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.2790 | Range: [-99.8990,  95.2714]
+    - Latent Grid:                  Runs: 3  | Std Dev:  60.0725 | Range: [-99.8990,  96.9285]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.8%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.3554 | Range: [-99.8990,  95.3824]
+    - Latent Grid:                  Runs: 3  | Std Dev:  59.2453 | Range: [-99.8990,  96.3945]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.5%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.4470 | Range: [-99.8990,  95.7471]
+    - Latent Grid:                  Runs: 3  | Std Dev:  64.6941 | Range: [-99.8990,  96.7743]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.5%]
+
+  ### Stat: 'length' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev: 339.5523 | Range: [ 68.7241, 999.0000]
+    - Latent Grid:                  Runs: 2  | Std Dev:  13.9227 | Range: [697.1429, 999.0000]
+    - Range Coverage %:             [Lower Bound:   32.4%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 335.9237 | Range: [ 69.2014, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev:  86.9338 | Range: [237.1905, 999.0000]
+    - Range Coverage %:             [Lower Bound:   81.9%] [Upper Bound:  100.0%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 333.2621 | Range: [ 67.6803, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev:  69.5390 | Range: [219.6667, 999.0000]
+    - Range Coverage %:             [Lower Bound:   83.7%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.0468 | Range: [ 65.8808, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 332.7597 | Range: [ 79.2302, 999.0000]
+    - Range Coverage %:             [Lower Bound:   98.6%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 304.1934 | Range: [ 65.8742, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 280.8555 | Range: [ 90.2545, 999.0000]
+    - Range Coverage %:             [Lower Bound:   97.4%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 303.9050 | Range: [ 65.8675, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 262.6768 | Range: [ 86.4783, 999.0000]
+    - Range Coverage %:             [Lower Bound:   97.8%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 290.4666 | Range: [ 65.9338, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 302.1890 | Range: [ 67.8639, 999.0000]
+    - Range Coverage %:             [Lower Bound:   99.8%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 295.5061 | Range: [ 65.9073, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 308.1263 | Range: [ 66.3333, 999.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev: 294.9359 | Range: [ 65.8543, 999.0000]
+    - Latent Grid:                  Runs: 3  | Std Dev: 310.4961 | Range: [ 66.2133, 999.0000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:   0.3117 | Range: [  0.0001,   1.9892]
+    - Latent Grid:                  Runs: 2  | Std Dev:   0.0812 | Range: [  0.0005,   0.6442]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   32.4%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3346 | Range: [  0.0000,   2.0558]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.1500 | Range: [  0.0002,   1.4649]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   71.3%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3306 | Range: [  0.0000,   2.0831]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.1177 | Range: [  0.0000,   1.0449]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   50.2%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3090 | Range: [  0.0000,   2.0720]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2340 | Range: [  0.0000,   1.9058]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   92.0%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3039 | Range: [  0.0000,   2.0827]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3273 | Range: [  0.0000,   2.0635]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.1%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3071 | Range: [  0.0000,   2.0879]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3581 | Range: [  0.0000,   2.0812]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.7%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.2873 | Range: [  0.0002,   2.0495]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2953 | Range: [  0.0000,   2.0899]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.0%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.2930 | Range: [  0.0002,   2.0907]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.2612 | Range: [  0.0000,   2.0823]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.6%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:   0.3006 | Range: [  0.0001,   2.1018]
+    - Latent Grid:                  Runs: 3  | Std Dev:   0.3324 | Range: [  0.0000,   2.0868]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   99.3%]
+
+  ### Stat: 'standard' ###
+  - Policy: small   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 2  | Std Dev:  69.7335 | Range: [-99.9000,  96.5580]
+    - Latent Grid:                  Runs: 2  | Std Dev:  15.0327 | Range: [-86.0543,  69.0343]
+    - Range Coverage %:             [Lower Bound:   93.0%] [Upper Bound:   86.0%]
+  - Policy: small   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.5254 | Range: [-99.9000,  97.9706]
+    - Latent Grid:                  Runs: 3  | Std Dev:  29.3581 | Range: [-95.4747,  98.9011]
+    - Range Coverage %:             [Lower Bound:   97.8%] [Upper Bound:  100.5%]
+  - Policy: small   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  69.1416 | Range: [-99.9000,  98.6530]
+    - Latent Grid:                  Runs: 3  | Std Dev:  38.1876 | Range: [-99.8999,  98.7283]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.0%]
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.0594 | Range: [-99.9000,  94.1708]
+    - Latent Grid:                  Runs: 3  | Std Dev:  75.0104 | Range: [-99.9000,  98.7164]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.3%]
+  - Policy: medium  | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2238 | Range: [-99.9000,  94.1157]
+    - Latent Grid:                  Runs: 3  | Std Dev:  68.5360 | Range: [-99.9000,  98.0675]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.0%]
+  - Policy: medium  | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  65.2195 | Range: [-99.9000,  94.3271]
+    - Latent Grid:                  Runs: 3  | Std Dev:  62.7402 | Range: [-99.9000,  98.2607]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.0%]
+  - Policy: large   | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  61.9313 | Range: [-99.9000,  93.4158]
+    - Latent Grid:                  Runs: 3  | Std Dev:  66.2299 | Range: [-99.9000,  95.4685]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.1%]
+  - Policy: large   | Dataset: 50000 
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  63.1208 | Range: [-99.9000,  93.4197]
+    - Latent Grid:                  Runs: 3  | Std Dev:  68.0572 | Range: [-99.9000,  94.7584]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.7%]
+  - Policy: large   | Dataset: 100000
+    - Selected Policies (Baseline): Runs: 3  | Std Dev:  62.9452 | Range: [-99.9000,  93.4220]
+    - Latent Grid:                  Runs: 3  | Std Dev:  68.2894 | Range: [-99.9000,  94.6262]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  100.6%]

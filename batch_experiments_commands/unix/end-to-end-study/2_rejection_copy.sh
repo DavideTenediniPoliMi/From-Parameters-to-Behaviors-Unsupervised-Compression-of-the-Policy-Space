@@ -1,0 +1,6 @@
+python scripts/test_latent.py --source_dir trained_autoencoders_keep_10p_lr_0.0001_dim_1/MountainCarContinuous-v0_medium_50000_seed_13 --use_existing  --num_envs 1 --seed 1 --num_jobs 1 --num_points 100 --remove_color_bar
+python scripts/test_latent.py --source_dir trained_autoencoders_keep_10p_lr_0.0001_dim_2/MountainCarContinuous-v0_medium_50000_seed_13 --use_existing  --num_envs 1 --seed 1 --num_jobs 1 --num_points 50 --remove_color_bar
+python scripts/test_latent.py --source_dir trained_autoencoders_keep_10p_lr_0.0001_dim_3/MountainCarContinuous-v0_medium_50000_seed_13 --use_existing  --num_envs 1 --seed 1 --num_jobs 1 --num_points 50 --remove_color_bar
+python scripts/test_latent.py --source_dir trained_autoencoders_keep_10p_lr_0.0001_dim_1/MountainCarContinuous-v0_large_50000_seed_22 --use_existing  --num_envs 1 --seed 1 --num_jobs 1 --num_points 100 --remove_color_bar
+python scripts/test_latent.py --source_dir trained_autoencoders_keep_10p_lr_0.0001_dim_2/MountainCarContinuous-v0_large_50000_seed_22 --use_existing  --num_envs 1 --seed 1 --num_jobs 1 --num_points 50 --remove_color_bar
+python scripts/test_latent.py --source_dir trained_autoencoders_keep_10p_lr_0.0001_dim_3/MountainCarContinuous-v0_large_50000_seed_22 --use_existing  --num_envs 1 --seed 1 --num_jobs 1 --num_points 100 --remove_color_bar

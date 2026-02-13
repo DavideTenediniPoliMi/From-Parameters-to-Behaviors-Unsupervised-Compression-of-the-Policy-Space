@@ -1,0 +1,125 @@
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.0001, Dim=1
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 10/25 collapsed runs.
+  Breakdown by Policy Size:
+    - small  : 0 run(s)
+    - medium : 10 run(s)
+    - large  : 0 run(s)
+  Breakdown by Dataset Size:
+    - 10000 : 10 run(s)
+    - 50000 : 0 run(s)
+    - 100000: 0 run(s)
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 15 | Std Dev:  63.2039 | Range: [  0.0000, 898.2072]
+    - Latent Grid:                  Runs: 15 | Std Dev:  60.6100 | Range: [  0.0000, 393.9359]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   43.9%]
+
+  ### Stat: 'left' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 15 | Std Dev:  63.1205 | Range: [-99.8990,  96.1005]
+    - Latent Grid:                  Runs: 15 | Std Dev:  59.0647 | Range: [-99.8849,  99.3779]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.7%]
+
+  ### Stat: 'length' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 15 | Std Dev: 307.5983 | Range: [ 65.9735, 999.0000]
+    - Latent Grid:                  Runs: 15 | Std Dev: 339.1111 | Range: [ 79.0159, 999.0000]
+    - Range Coverage %:             [Lower Bound:   98.6%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 15 | Std Dev:   0.3079 | Range: [  0.0000,   2.1001]
+    - Latent Grid:                  Runs: 15 | Std Dev:   0.2856 | Range: [  0.0001,   1.8025]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   85.8%]
+
+  ### Stat: 'standard' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 15 | Std Dev:  65.9012 | Range: [-99.9000,  94.2795]
+    - Latent Grid:                  Runs: 15 | Std Dev:  69.0764 | Range: [-99.8993,  98.9702]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.4%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.0001, Dim=2
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 0/25 collapsed runs.
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 25 | Std Dev:  62.8539 | Range: [  0.0000, 898.2072]
+    - Latent Grid:                  Runs: 25 | Std Dev:  58.6884 | Range: [  0.0000, 467.7136]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   52.1%]
+
+  ### Stat: 'left' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 25 | Std Dev:  63.0655 | Range: [-99.8990,  96.1214]
+    - Latent Grid:                  Runs: 25 | Std Dev:  59.1304 | Range: [-99.8990,  99.4985]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.7%]
+
+  ### Stat: 'length' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 25 | Std Dev: 306.5750 | Range: [ 65.9073, 999.0000]
+    - Latent Grid:                  Runs: 25 | Std Dev: 313.2818 | Range: [ 76.6462, 999.0000]
+    - Range Coverage %:             [Lower Bound:   98.8%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 25 | Std Dev:   0.3083 | Range: [  0.0000,   2.1001]
+    - Latent Grid:                  Runs: 25 | Std Dev:   0.2478 | Range: [  0.0000,   2.0724]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   98.7%]
+
+  ### Stat: 'standard' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 25 | Std Dev:  65.6811 | Range: [-99.9000,  94.4327]
+    - Latent Grid:                  Runs: 25 | Std Dev:  67.6809 | Range: [-99.9000,  98.7000]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.2%]
+
+================================================================================
+ANALYZING: Percentile=10, LR=0.0001, Dim=3
+================================================================================
+
+--- Latent Space Collapse Summary ---
+Found 0/25 collapsed runs.
+
+--- Aggregated Statistics & Range Coverage ---
+
+  ### Stat: 'height' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 25 | Std Dev:  62.8539 | Range: [  0.0000, 898.2072]
+    - Latent Grid:                  Runs: 25 | Std Dev:  59.8838 | Range: [  0.0000, 434.7726]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   48.4%]
+
+  ### Stat: 'left' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 25 | Std Dev:  63.0655 | Range: [-99.8990,  96.1214]
+    - Latent Grid:                  Runs: 25 | Std Dev:  62.4336 | Range: [-99.8990,  99.2698]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  101.6%]
+
+  ### Stat: 'length' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 25 | Std Dev: 306.5750 | Range: [ 65.9073, 999.0000]
+    - Latent Grid:                  Runs: 25 | Std Dev: 304.3561 | Range: [ 75.7252, 999.0000]
+    - Range Coverage %:             [Lower Bound:   98.9%] [Upper Bound:  100.0%]
+
+  ### Stat: 'speed' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 25 | Std Dev:   0.3083 | Range: [  0.0000,   2.1001]
+    - Latent Grid:                  Runs: 25 | Std Dev:   0.2794 | Range: [  0.0000,   2.0510]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:   97.7%]
+
+  ### Stat: 'standard' ###
+  - Policy: medium  | Dataset: 10000 
+    - Selected Policies (Baseline): Runs: 25 | Std Dev:  65.6811 | Range: [-99.9000,  94.4327]
+    - Latent Grid:                  Runs: 25 | Std Dev:  67.1593 | Range: [-99.9000,  98.9219]
+    - Range Coverage %:             [Lower Bound:  100.0%] [Upper Bound:  102.3%]

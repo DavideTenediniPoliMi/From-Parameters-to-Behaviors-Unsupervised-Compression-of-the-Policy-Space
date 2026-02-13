@@ -1,0 +1,99 @@
+#env: MountainCarContinuous-v0
+env: HalfCheetah-v5
+# env: Hopper-v5
+# env: Pendulum-v1
+#env: Reacher-v5
+
+defaults:
+  seed: 42
+  param_range: 2.5
+  num_envs: 8
+  num_policies: 100000
+  num_expected_eps: 10
+  action_size:
+    MountainCarContinuous-v0: 1
+    Reacher-v5: 2
+    HalfCheetah-v5: 6
+    Pendulum-v1: 1
+    Hopper-v5: 3
+  obs_size:
+    MountainCarContinuous-v0: 2
+    Reacher-v5: 6
+    HalfCheetah-v5: 17
+    Pendulum-v1: 2
+    Hopper-v5: 11
+  stats: 
+    MountainCarContinuous-v0: ["length", "standard", "speed", "left", "height"]
+    Reacher-v5: ["speed", "rot_ccw", "rot_cw", "radial_speed"]
+    HalfCheetah-v5: ["forward_2", "backward_2", "jump_05", "joint_vel_35", "frontflip", "backflip"]
+    Pendulum-v1: ["down", "energy", "rot_cw", "rot_ccw", "standard"]
+    Hopper-v5: ["standard", "forward_1", "backward_1", "jump_13", "stand_still"]
+  chunk_size: 1000
+  num_jobs: 8
+
+  num_states_rej: 3000
+  k_neighbors_rej: 15
+
+  latent_dim: 2
+  epochs_aut: 75
+  batch_size: 64
+  validation_split: 0.2
+  n_states_per_net: 1000
+
+  num_points: 40
+  num_generations: 50
+  center_learning_rate: 0.15
+  popsize: 20
+  stdev_learning_rate: 0.15
+  stdev_init: 1.0
+  update_type: "natural"
+  target_space: "latent"
+  eval_freq_steps: 2500
+  num_runs: 3
+
+keep_percentages: [0.1]
+
+policy:
+  layer_shapes:
+    small:
+      - [-1, 4, true]
+      - [4, -1, true]
+    medium:
+      - [-1, 32, true]
+      - [32, 32, true]
+      - [32, -1, true]
+    medium_large:
+      - [-1, 64, true]
+      - [64, 64, true]
+      - [64, -1, true]
+    large:
+      - [-1, 400, true]
+      - [400, 300, true]
+      - [300, -1, true]
+
+  activation_func: elu
+  last_activation_func: tanh
+  learning_rate: 1e-4
+  loss_func: mse
+
+autoencoder:
+  # input and output shapes depend on policy and latent dim
+  encoder_layers_shapes: 
+    - [-1, 25, true]
+    - [25, 10, true]
+    - [10, -1, true]
+  decoder_layers_shapes:
+    - [-1, 10, true]
+    - [10, 25, true]
+    - [25, -1, true]
+
+  loss_func: mse
+  activation_func: elu
+  learning_rate: 0.0001
+
+  training_args:
+    lr_scheduler:
+      type: plateau
+      factor: 0.5
+      patience: 15
+    early_stopping: null
